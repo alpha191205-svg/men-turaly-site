@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мен туралы — [Атың]</title>
+  <meta name="description" content="Жеке сайт [Атың]. Мен туралы қысқаша, дағдылар, жобалар және байланыс." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#6ee7b7; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
+      --radius:16px; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:linear-gradient(180deg,#071021 0%,var(--bg) 100%); color:#e6eef6; line-height:1.45}
+    .container{max-width:980px;margin:36px auto;padding:20px}
+
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:22px;overflow:hidden;flex:0 0 110px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .intro{flex:1}
+    h1{margin:0;font-size:28px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+
+    nav{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+    .chip{background:var(--glass);padding:8px 12px;border-radius:999px;font-size:14px;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:24px}
+    @media(max-width:880px){main{grid-template-columns:1fr} .avatar{display:none}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    section h2{margin:0 0 10px;font-size:18px}
+    .about p{color:var(--muted)}
+
+    .skills{display:flex;gap:8px;flex-wrap:wrap}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:10px;font-size:14px;color:var(--muted)}
+
+    .projects{display:grid;gap:12px}
+    .proj{display:flex;gap:12px;align-items:center}
+    .proj .thumb{width:64px;height:48px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#60a5fa);flex:0 0 64px}
+    .proj h3{margin:0;font-size:15px}
+    .proj p{margin:4px 0 0;color:var(--muted);font-size:13px}
+
+    aside .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-item{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005))}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#60a5fa);color:#012; font-weight:600;text-decoration:none}
+
+    footer{text-align:center;color:var(--muted);margin:28px 0 8px;font-size:13px}
+
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar card">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Аватар">
+      </div>
+      <div class="intro">
+        <h1>[Атың Тегің]</h1>
+        <p class="lead">Өзің туралы қысқаша — мысалы: студент, бағдарламашы, дизайнер, музыкант. Қызығушылықтар: музыка, спорт, кодтау.</p>
+        <nav>
+          <span class="chip">Қала: [қала]</span>
+          <span class="chip">Жас: [жасы]</span>
+          <span class="chip">Тіл: Қазақша</span>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <section class="card about">
+          <h2>Мен туралы</h2>
+          <p>Бұл жерде өзің туралы 2–4 сөйлем жаз: немен айналысасың, мақсаттарың мен қызығушылықтарың. Мысалы:
+          Мен — веб‑әзірлеушімін және музыка сүйгішпін. HTML/CSS/JS‑пен жұмыс істеймін, қарапайым әрі жылдам сайттар жасағанды ұнатамын. Бос уақытымда жаттығамын, музыка тыңдаймын және жаңа технологиялар үйренемін.</p>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Дағдылар</h2>
+          <div class="skills" id="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Git</span>
+            <span class="skill">Figma</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Жобалар</h2>
+          <div class="projects">
+            <article class="proj">
+              <div class="thumb"></div>
+              <div>
+                <h3>Жоба 1 — Жеке сайт</h3>
+                <p class="muted">Қысқаша сипаттама — не істелді, қандай технология қолданылды.</p>
+              </div>
+            </article>
+
+            <article class="proj">
+              <div class="thumb"></div>
+              <div>
+                <h3>Жоба 2 — Музыкалық топтама</h3>
+                <p class="muted">Сүйікті тректеріңмен плейлист немесе бет.</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Блог / жазбалар</h2>
+          <p class="muted">Егер блог жүргізгің келсе — осы жерге жазбаларға сілтемелер қоса аласың. Немесе жеке HTML беттер жасай аласың.</p>
+        </section>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h2>Байланыс</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <div>✉️</div>
+              <div>
+                <div style="font-weight:600">Электронды пошта</div>
+                <div class="muted">you@example.com</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div>🔗</div>
+              <div>
+                <div style="font-weight:600">GitHub</div>
+                <div class="muted">github.com/yourname</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div>🎧</div>
+              <div>
+                <div style="font-weight:600">Музыка</div>
+                <div class="muted">Spotify / VK / сүйікті плейлист</div>
+              </div>
+            </div>
+
+            <a class="btn" href="mailto:you@example.com">Хат жазу</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2>Қысқаша</h2>
+          <p class="muted">Бой: [мысалы 167 см] • Хобби: музыка, спорт • Жаттығу: Дс/Ср/Жм</p>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> [Атың]. Сайт HTML және CSS арқылы жасалған.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
